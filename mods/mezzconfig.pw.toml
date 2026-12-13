@@ -1,13 +1,13 @@
 name = "MezzConfig"
-filename = "mezz_config-1.21.1-neoforge-0.6.9-standalone.jar"
+filename = "mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/RdGonQpr/mezz_config-1.21.1-neoforge-0.6.9-standalone.jar"
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/20M07wi0/mezz_config-1.21.1-neoforge-0.7.3-standalone.jar"
 hash-format = "sha512"
-hash = "2a20fdcca268c0f80547806582c94d79de6d339aabd3714af4bc5cf25ce983028f72ae707d52b44786adeb4e4c1976bebd7dbc4a75a3bf4575ec44c2bcd28dc3"
+hash = "e4d5d7a0ceb69b83afb55a461ef3178f4cbd2c7c067170a27815c185c20bf0b6c11af28a7f26a58d8d80b4a6ce394118a077d10305fb8bcbdfbd43617ed853e7"
 
 [update]
 [update.modrinth]
 mod-id = "7tEfOcA7"
-version = "RdGonQpr"
+version = "20M07wi0"

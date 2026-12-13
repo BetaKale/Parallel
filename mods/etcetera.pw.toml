@@ -1,13 +1,13 @@
 name = "Etcetera"
-filename = "etcetera-neoforge-1.21.1-2.2.7.jar"
+filename = "etcetera-neoforge-1.21.1-2.3.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/TaRVOwJr/versions/EsBISgeL/etcetera-neoforge-1.21.1-2.2.7.jar"
+url = "https://cdn.modrinth.com/data/TaRVOwJr/versions/K5RYytzB/etcetera-neoforge-1.21.1-2.3.0.jar"
 hash-format = "sha512"
-hash = "ce42df3bed033980c6c0718b5a077b676ca48c9a0a44cd2207eef2170ec5b08ca6fa268bd2fde712e9a9373b92f5b48e79d025b9c6ff1e0a745c5a488660cbb7"
+hash = "58b1c3befee0891f7a1d864b7ad378af7409294b5f6805a767516ff5fba53f31e886171c6f50a947545459596e2df1de0af277d25c7e5c7e47195798c4d6f587"
 
 [update]
 [update.modrinth]
 mod-id = "TaRVOwJr"
-version = "EsBISgeL"
+version = "K5RYytzB"

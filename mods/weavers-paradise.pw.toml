@@ -1,13 +1,13 @@
 name = "Weavers Paradise"
-filename = "weaversparadise-1.6.3.1.jar"
+filename = "weaversparadise-1.6.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Q5xngUCT/versions/Tyu2r6jr/weaversparadise-1.6.3.1.jar"
+url = "https://cdn.modrinth.com/data/Q5xngUCT/versions/ua1037dF/weaversparadise-1.6.4.jar"
 hash-format = "sha512"
-hash = "7f69a663b15807ea055b289164f26102df23f0fa6e7865b52d1e20f7e33719e65a96b8a799128b677598a3dbdcd9b8048e71be78e8d242378abb40e0ece015e5"
+hash = "c1d959c89e156e7d0a3678f0424d2c2326acc84129582ab33b369dba5a02fcf44176c63ad980920ae4c0f77f1aee6b4831c794135d0dd279780a3d23e5c749ca"
 
 [update]
 [update.modrinth]
 mod-id = "Q5xngUCT"
-version = "Tyu2r6jr"
+version = "ua1037dF"

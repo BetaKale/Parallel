@@ -1,13 +1,13 @@
 name = "Dye The World!"
-filename = "dye_the_world-2.5.0.jar"
+filename = "dye-the-world-3.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/naUMeOvG/versions/UNSOtowm/dye_the_world-2.5.0.jar"
+url = "https://cdn.modrinth.com/data/naUMeOvG/versions/EW374RZ8/dye-the-world-3.0.2.jar"
 hash-format = "sha512"
-hash = "c52b82007a597156c1efa2511fe479a31438f4d42597eae58e7acc0a679a2db4edf67c1f1f0a42f1f161d4049bb5684791c2536fe91e35e74963cf117ef8c994"
+hash = "749e0cf11fb797ba160939ebc36b99242aeee1ddfbf95a3ea3755d9be5d8856c05204d7457a3e5f76addd841997125d76d12d875972c46660726f107d5c05327"
 
 [update]
 [update.modrinth]
 mod-id = "naUMeOvG"
-version = "UNSOtowm"
+version = "EW374RZ8"
